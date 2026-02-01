@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quản lý thư viện</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <div class="block">
+    <h1 id="site-title">Quản lý thư viện</h1>
+    <p class="subtitle">Trường THPT Nguyễn Văn A</p>
+  </div>
+
+  <!-- NAVIGATION (dùng table để ra bố cục ngang giống ảnh, không cần flex) -->
+  <div class="block">
+    <p class="nav-title">Navigation Menu</p>
+
+    <table class="nav-menu" cellspacing="0" cellpadding="0">
+      <tr>
+        <td>
+          <a href="#gioi-thieu">Giới thiệu</a>
+        </td>
+        <td>
+          <a href="#danh-muc">Danh mục sách</a>
+        </td>
+        <td>
+          <a href="#muon-tra">Mượn / Trả</a>
+        </td>
+        <td>
+          <a href="#noi-quy">Nội quy</a>
+        </td>
+        <td>
+          <a href="#lien-he">Liên hệ</a>
+        </td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- 3 CỘT (dùng table + cellspacing để tạo khoảng cách như ảnh) -->
+  <table class="layout-table" width="100%" >
+    <tr>
+
+      <!-- LEFT SIDEBAR -->
+      <td width="24%" valign="top">
+        <div class="block">
+          <p class="col-title">Content</p>
+
+          <div class="box" id="gioi-thieu">
+            <h3>Thông báo</h3>
+            <p class="note">• Giờ mở cửa: 07:30 – 16:30 (T2–T6)</p>
+            <p class="note">• Mỗi học sinh mượn tối đa 02 cuốn / 07 ngày</p>
+          </div>
+
+          <div class="box">
+            <h3>Hình ảnh thư viện</h3>
+            <img class="media" src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=1200&auto=format&fit=crop" alt="Kệ sách" />
+            <p class="note">Ảnh minh họa không gian đọc sách.</p>
+          </div>
+
+          <div class="box" >
+            <h3>Nội quy nhanh</h3>
+            <p class="note">1) Giữ trật tự, không ăn uống trong phòng.</p>
+            <p class="note">2) Không gấp/gạch sách; báo thủ thư khi sách hỏng.</p>
+            <p class="note">3) Trả đúng hạn để không bị khóa mượn.</p>
+          </div>
+        </div>
+      </td>
+
+      <!-- MAIN CONTENT -->
+      <td width="52%" >
+        <div class="block">
+          <p class="col-title">Main Content</p>
+
+          <div class="box" id="danh-muc">
+            <h3>Danh mục sách nổi bật</h3>
+            <p class="note">Bảng dưới dùng để ôn lại thẻ <strong>table</strong> và CSS (border, padding, text-align).</p>
+
+            <table class="table" cellspacing="0" cellpadding="0">
+              <tr>
+                <th>Mã sách</th>
+                <th>Tên sách</th>
+                <th>Thể loại</th>
+                <th>Tình trạng</th>
+              </tr>
+              <tr>
+                <td>BK001</td>
+                <td>HTML &amp; CSS Căn Bản</td>
+                <td>Tin học</td>
+                <td>Còn</td>
+              </tr>
+              <tr>
+                <td>BK002</td>
+                <td>Tuổi Trẻ Đáng Giá Bao Nhiêu</td>
+                <td>Kỹ năng</td>
+                <td>Còn</td>
+              </tr>
+              <tr>
+                <td>BK003</td>
+                <td>Dế Mèn Phiêu Lưu Ký</td>
+                <td>Văn học</td>
+                <td>Đang mượn</td>
+              </tr>
+            </table>
+          </div>
+
+          <div class="box" >
+            <h3>Phiếu mượn / trả (mẫu)</h3>
+
+            <p class="label">Họ tên học sinh</p>
+            <input class="input" type="text" placeholder="Ví dụ: Nguyễn Văn A" />
+
+            <p class="label">Mã sách</p>
+            <input class="input" type="text" placeholder="Ví dụ: BK001" />
+
+            <p class="label">Hình thức</p>
+            <table class="radio-table" width="100%" cellspacing="10" cellpadding="0">
+              <tr>
+                <td valign="top">
+                  <input type="radio" name="action" id="muon" checked />
+                  <label for="muon">Mượn</label>
+                </td>
+                <td valign="top">
+                  <input type="radio" name="action" id="tra" />
+                  <label for="tra">Trả</label>
+                </td>
+              </tr>
+            </table>
+
+            <button class="btn">Ghi nhận</button>
+            <p class="note">* Đây là form mẫu để luyện bố cục và thuộc tính CSS căn bản.</p>
+          </div>
+
+          <div class="box">
+            <h3>Video giới thiệu (nhúng)</h3>
+            <iframe class="media" height="360" src="video.mp4" title="HTML CSS" frameborder="0" allowfullscreen></iframe>
+            <p class="note">Video dùng để luyện bố cục: chèn media + canh khung.</p>
+          </div>
+        </div>
+      </td>
+
+      <!-- RIGHT SIDEBAR -->
+      <td width="24%" valign="top">
+        <div class="block">
+          <p class="col-title">Content</p>
+
+          <div class="box">
+            <h3>Tìm nhanh</h3>
+            <p class="label">Từ khóa</p>
+            <input class="input" type="text" placeholder="VD: CSS, truyện, kỹ năng..." />
+            <button class="btn">Tìm</button>
+          </div>
+
+          <div class="box" id="lien-he">
+            <h3>Liên hệ thủ thư</h3>
+            <p class="note">• Email: thuvien@school.edu.vn</p>
+            <p class="note">• Điện thoại: 0900 000 000</p>
+          </div>
+
+          <div class="box">
+            <h3>Góc trích dẫn</h3>
+            <p class="note note-tight">“Hôm nay đọc gì?”</p>
+            <p class="note">Chọn 1 trang sách – bạn sẽ có 1 ý tưởng mới.</p>
+          </div>
+        </div>
+      </td>
+
+    </tr>
+  </table>
+
+  <!-- FOOTER -->
+  <div class="block">
+    <p class="footer-text">Web ôn tập HTML/CSS căn bản</p>
+  </div>
+
+</body>
+</html>
